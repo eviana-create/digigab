@@ -1,8 +1,8 @@
+
 import react from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
 
-export default defineConfig(({ command }) => ({
+export default defineConfig(({ mode }) => ({
   plugins: [react()],
-
-  base: command === "build" ? "/digigab/" : "/",
+  base: mode === "github" ? "/digigab/" : "/",
 }));
