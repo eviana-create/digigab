@@ -24,7 +24,7 @@ const projetos = [
   },
   {
     numero: "03",
-    nome: "Rasga-Preço",
+    nome: "UM Variedades",
     categoria: "PWA / Ofertas",
     descricao:
       "Projeto de aplicação para divulgação de ofertas e produtos, com estrutura de vitrine digital e área administrativa planejada.",
